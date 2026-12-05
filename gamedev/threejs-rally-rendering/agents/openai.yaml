@@ -1,0 +1,4 @@
+interface:
+  display_name: "Three.js Rally Rendering"
+  short_description: "Rally surfaces, lighting, effects and visual review"
+  default_prompt: "Use $threejs-rally-rendering to implement or review this rally scene with explicit render ownership, bounded effects, and evidence-based visual acceptance."

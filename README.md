@@ -173,6 +173,17 @@ Turns rough game ideas into precise Godot 4 prompts, specs, implementation plans
 
 ---
 
+#### 🏁 [`threejs-rally-rendering`](gamedev/threejs-rally-rendering/SKILL.md)
+**Status:** Initial release · **Domain:** Three.js / React Three Fiber Rally Rendering
+
+Engineering workflow for render ownership, road surface transitions, fog and headlights, pooled contact-aware effects, skidmark aging, GLB grounding, disposal, and performance budgets. Separates static checks from browser, GPU, and human evidence and preserves capture authorization boundaries.
+
+**Triggers on:** Implementing or reviewing rally scene rendering in Three.js or R3F, including surface, lighting, vehicle placement, effects, and visual regressions.
+
+**Source:** [Standalone repository](https://github.com/hmazomba/threejs-rally-rendering). Copy the complete folder, including `agents/` and `references/`, into your skills directory; invoke `$threejs-rally-rendering`.
+
+---
+
 ### 🎵 Creative
 
 ---
@@ -251,6 +262,10 @@ Skills/
 │   └── threejs-prompt-optimizer/
 │       └── SKILL.md
 ├── gamedev/
+│   ├── threejs-rally-rendering/
+│   │   ├── SKILL.md
+│   │   ├── agents/
+│   │   └── references/
 │   └── unity-gamedev-advisor/
 │       └── SKILL.md
 ├── general/
